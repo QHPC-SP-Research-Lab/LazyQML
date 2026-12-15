@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This repository is outdated.** LazyQML has been superseded by **PLazyQML**.
+> Please use the new repository: https://github.com/QHPC-SP-Research-Lab/PLazyQML
+
 ![LazyQML](./docs/logo.jpg)
 --- 
 [![Pypi](https://img.shields.io/badge/pypi-%23ececec.svg?style=for-the-badge&logo=pypi&logoColor=1f73b7)](https://pypi.python.org/pypi/lazyqml)
