@@ -1,5 +1,8 @@
 # Installation
 
+!!! warning "This project is outdated"
+    LazyQML has been superseded by [PLazyQML](https://github.com/QHPC-SP-Research-Lab/PLazyQML). For new projects, install that library instead.
+
 ## Stable release
 
 To install lazyqml, run this command in your terminal:

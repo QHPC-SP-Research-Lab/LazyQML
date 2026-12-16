@@ -1,5 +1,5 @@
 site_name: lazyqml
-site_description: LazyQML benchmarking utility to test quantum machine learning models.
+site_description: "Outdated: superseded by PLazyQML. LazyQML benchmarking utility to test quantum machine learning models."
 site_author: QHPC Group
 site_url: https://QHPC-SP-Research-Lab.github.io/lazyqml
 repo_url: https://github.com/QHPC-SP-Research-Lab/LazyQML
@@ -62,6 +62,7 @@ markdown_extensions:
 
 nav:
     - Home: index.md
+    - PLazyQML (new repository): https://github.com/QHPC-SP-Research-Lab/PLazyQML
     - Installation: installation.md
     # - Usage: usage.md
     # - Contributing: contributing.md
