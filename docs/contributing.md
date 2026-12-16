@@ -1,5 +1,8 @@
 # Contributing 
 
+!!! warning "This project is outdated"
+    Please send bug reports, ideas and pull requests to [PLazyQML](https://github.com/QHPC-SP-Research-Lab/PLazyQML).
+
 Contributions are welcome, and they are greatly appreciated! Every
 little bit helps, and credit will always be given.
 

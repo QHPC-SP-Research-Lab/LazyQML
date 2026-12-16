@@ -1,10 +1,10 @@
 [project]
 name = "lazyqml"
-version = "0.1.23"
+version = "0.1.24"
 dynamic = [
     "dependencies",
 ]
-description = "LazyQML benchmarking utility to test quantum machine learning models."
+description = "Outdated: superseded by PLazyQML. LazyQML benchmarking utility to test quantum machine learning models."
 readme = "README.md"
 requires-python = ">=3.12"
 keywords = [
@@ -15,6 +15,7 @@ authors = [
   {name = "QHPC Group", email = "qhpcgroup@gmail.com"},
 ]
 classifiers = [
+    "Development Status :: 7 - Inactive",
     "Intended Audience :: Science/Research",
     "License :: OSI Approved :: MIT License",
     "Natural Language :: English",
@@ -48,7 +49,7 @@ universal = true
 
 
 [tool.bumpversion]
-current_version = "0.1.23"
+current_version = "0.1.24"
 commit = true
 tag = true
 
@@ -72,6 +73,7 @@ max-line-length = 88
 
 [project.urls]
 Homepage = "https://github.com/QHPC-SP-Research-Lab/LazyQML"
+"PLazyQML (successor)" = "https://github.com/QHPC-SP-Research-Lab/PLazyQML"
 
 [build-system]
 requires = ["setuptools>=64", "setuptools_scm>=8"]
